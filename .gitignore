@@ -1,0 +1,6 @@
+profile/gh_user.json
+profile/gh_repos.json
+profile/gh_avatar.png
+profile/gh_achievements.html
+__pycache__/
+*.pyc
