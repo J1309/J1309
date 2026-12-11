@@ -16,7 +16,7 @@
     <line x1="853" y1="32" x2="853" y2="178" stroke="#26292E" stroke-width="1"/>
 
     <g transform="translate(213,0)" text-anchor="middle">
-      <text y="88" font-family="Bricolage" font-weight="800" font-size="44" fill="#F3EEE6">476</text>
+      <text y="88" font-family="Bricolage" font-weight="800" font-size="44" fill="#F3EEE6">484</text>
       <text y="122" font-family="Bricolage" font-weight="700" font-size="16" fill="#FFD45C">Total Contributions</text>
       <text y="148" font-family="Fragment" font-size="12" fill="#A29C94">2025-12-07 — Present</text>
     </g>
