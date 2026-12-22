@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=J1309&color=FF8A3D&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
-
-<p align="center">
   <img src="./profile/cards/02-about-chat.svg" width="100%" alt="About Justin Eapen"/>
 </p>
 
