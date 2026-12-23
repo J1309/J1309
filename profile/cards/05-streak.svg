@@ -16,7 +16,7 @@
     <line x1="853" y1="32" x2="853" y2="178" stroke="#26292E" stroke-width="1"/>
 
     <g transform="translate(213,0)" text-anchor="middle">
-      <text y="88" font-family="Bricolage" font-weight="800" font-size="44" fill="#F3EEE6">489</text>
+      <text y="88" font-family="Bricolage" font-weight="800" font-size="44" fill="#F3EEE6">490</text>
       <text y="122" font-family="Bricolage" font-weight="700" font-size="16" fill="#FFD45C">Total Contributions</text>
       <text y="148" font-family="Fragment" font-size="12" fill="#A29C94">2025-12-21 — Present</text>
     </g>
@@ -27,7 +27,7 @@
       <path class="flame" d="M0,22 C6,30 10,36 7,44 C5,49 -5,49 -7,44 C-10,36 -5,30 0,22 Z" fill="#FF8A3D"/>
       <text y="98" font-family="Bricolage" font-weight="800" font-size="36" fill="#F3EEE6">1</text>
       <text y="156" font-family="Bricolage" font-weight="700" font-size="16" fill="#FF8A3D">Current Streak</text>
-      <text y="178" font-family="Fragment" font-size="12" fill="#A29C94">2026-12-18 — 2026-12-18</text>
+      <text y="178" font-family="Fragment" font-size="12" fill="#A29C94">2026-12-22 — 2026-12-22</text>
     </g>
 
     <g transform="translate(1066,0)" text-anchor="middle">
